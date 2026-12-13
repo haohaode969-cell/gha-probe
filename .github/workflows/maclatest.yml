@@ -1,0 +1,16 @@
+name: maclatest
+on:
+  workflow_dispatch:
+jobs:
+  m1:
+    runs-on: macos-latest
+    steps:
+      - run: sw_vers
+  m2:
+    runs-on: macos-15
+    steps:
+      - run: sw_vers
+  m3:
+    runs-on: macos-13
+    steps:
+      - run: sw_vers
